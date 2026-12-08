@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+           <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cashier Calculator</title>
+             <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Cashier Calculator</h1>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Admin</h2>
+
+                <label for="productName">Add a new product</label>
+     <div class="row">
+          <input id="productName" type="text" placeholder="Product name">
+  <button id="addProductButton" type="button">Add Product</button>
+      </div>
+
+        <label for="priceProduct">Set a price for a product</label>
+  <div class="row">
+          <select id="priceProduct"></select>
+        <input id="productPrice" type="number" min="0" step="0.01"
+                  placeholder="Price per unit">
+                        <button id="addPriceButton" type="button">Add Price</button>
+      </div>
+
+      <p id="adminMessage" class="message"></p>
+                          </section>
+
+    <section class="panel">
+      <h2>Checkout</h2>
+
+      <button id="newTransactionButton" class="wide-button" type="button">
+        New Transaction
+      </button>
+
+      <label for="checkoutProduct">Select a product</label>
+      <div class="row">
+              <select id="checkoutProduct"></select>
+        <label for="unitCount">Units:</label>
+        <input id="unitCount" type="text" value="1" readonly>
+        <button id="addToCartButton" type="button">Add to Cart</button>
+      </div>
+
+      <div class="keypad" aria-label="Unit keypad">
+        <button type="button" data-number="1">1</button>
+        <button type="button" data-number="2">2</button>
+        <button type="button" data-number="3">3</button>
+            <button type="button" data-number="4">4</button>
+        <button type="button" data-number="5">5</button>
+             <button type="button" data-number="6">6</button>
+        <button type="button" data-number="7">7</button>
+        <button type="button" data-number="8">8</button>
+        <button type="button" data-number="9">9</button>
+      </div>
+
+      <h3>Cart</h3>
+      <ul id="cartList"></ul>
+      <button id="payButton" class="wide-button pay-button" type="button">
+        Pay
+      </button>
+    </section>
+
+    <section class="panel">
+      <h2>Receipt</h2>
+      <div id="receipt">
+        <p>Your receipt will appear here after payment.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

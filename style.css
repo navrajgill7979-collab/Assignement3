@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+       font-family: Arial, sans-serif;
+  color: #222;
+  background: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+           max-width: 1200px;
+  margin: 20px auto;
+}
+
+.panel {
+  min-height: 500px;
+  padding: 16px;
+     background: #ddd;
+  border: 1px solid #aaa;
+}
+
+.panel h2 {
+  margin: -16px -16px 20px;
+      padding: 10px;
+  color: white;
+  background: #666;
+  text-align: center;
+}
+
+label {
+      display: block;
+  margin: 16px 0 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+        gap: 8px;
+  margin-bottom: 18px;
+}
+
+input,
+select,
+button {
+  min-width: 0;
+     padding: 9px;
+  font-size: 15px;
+}
+
+input,
+select {
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+      border: 1px solid #555;
+  background: #bbb;
+}
+
+button:hover {
+     background: #aaa;
+}
+
+.wide-button {
+  display: block;
+       width: 60%;
+  margin: 20px auto;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 55px);
+     justify-content: center;
+  gap: 8px;
+  margin: 28px 0;
+}
+
+.keypad button {
+     height: 42px;
+}
+
+#cartList {
+    padding-left: 20px;
+}
+
+.message {
+  min-height: 20px;
+          color: #9a1c1c;
+}
+
+#receipt {
+  padding: 12px;
+     background: white;
+  border: 1px solid #777;
+}
+
+#receipt table {
+  width: 100%;
+    border-collapse: collapse;
+}
+
+#receipt th,
+#receipt td {
+  padding: 5px;
+     border: 1px solid #999;
+  text-align: left;
+}
+
+#receipt .receipt-total {
+  margin-top: 12px;
+     line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: auto;
+  }
+}
